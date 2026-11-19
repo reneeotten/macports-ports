@@ -18,7 +18,7 @@ checksums           rmd160  b064cca0f5cb89c0649d4d30c3261915593e437b \
                     sha256  645d64f292f457120fc0ca18dbe38f665b4c21aaea38a2a88b5eead8f06f3d28 \
                     size    943610
 
-python.versions     310 311 312 313 314
+python.versions     310 311 312 313 314 315
 
 python.pep517_backend \
                     hatch
